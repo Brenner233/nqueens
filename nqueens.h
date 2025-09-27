@@ -1,3 +1,4 @@
+ssnqueens
 #ifndef NQUEENS_H
 #define NQUEENS_H
 
